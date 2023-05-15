@@ -7,4 +7,4 @@
 ## [提示工程工具](https://github.com/breakmatrix/prompt-engineering/wiki/%E6%8F%90%E7%A4%BA%E5%B7%A5%E7%A8%8B%E5%B7%A5%E5%85%B7)
 
 
-## [优秀Prompt实例](https://github.com/breakmatrix/prompt-engineering/wiki/%E4%BC%98%E7%A7%80-Promp-%E5%AE%9E%E4%BE%8B) 
+## [优秀Prompt例子](https://github.com/breakmatrix/prompt-engineering/wiki/%E4%BC%98%E7%A7%80-Promp-%E5%AE%9E%E4%BE%8B) 
