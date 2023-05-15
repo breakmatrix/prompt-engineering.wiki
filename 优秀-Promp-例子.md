@@ -57,3 +57,5 @@ you will ask as many questions as needed until you are confident you can produce
 
 或者使用这个免费工具：
 [www.seotraininglondon.org](https://www.seotraininglondon.org/promptbot/)
+
+## [市场营销例子](https://www.jasper.ai/blog/ai-prompts-for-business)
