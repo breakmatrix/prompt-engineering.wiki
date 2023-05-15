@@ -67,10 +67,10 @@ you will ask as many questions as needed until you are confident you can produce
 
 Prompt 1
 您将阅读一段，提取事实声明，然后使用搜索引擎结果对其进行事实核查
----
+~~~
 段落
 约翰·史密斯与露西·史密斯结婚。他们有五个孩子，他在微软担任软件工程师。我应该执行哪些搜索查询来对此进行事实核查？
----
+~~~
 
 chatgpt回复：
 
@@ -87,7 +87,7 @@ Prompt 2:
 - 约翰·史密斯嫁给了露西·史密斯
 - 约翰史密斯孩子的数量
 - John Smith 微软软件工程师
----
+~~~
 以下是搜索结果的片段：
 片段：
 [1] 约翰·史密斯的婚礼于 2012 年 9 月 25 日举行
@@ -95,7 +95,7 @@ Prompt 2:
 [3] 约翰在他的两个女儿和三个儿子的陪同下观看了足球比赛
 [4] 在微软工作 10 年后，史密斯创立了自己的初创公司 Tailspin Toys
 [5] John M 是镇上的铁匠，他娶了 Fiona。他们有一个女儿叫露西
----
+~~~
 鉴于这些片段，事实检查上面的每个事实声明。
 
 这个例子来自微软提示工程文档： [learn.microsoft.com](https://learn.microsoft.com/en-us/azure/cognitive-services/openai/concepts/advanced-prompt-engineering?pivots=programming-language-chat-completions) 。 也是我三月初开发的原型小工具，微软这个例子的prompt和我写的非常接近。
