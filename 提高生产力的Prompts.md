@@ -111,21 +111,21 @@ Prompt 2:
 英文原文：
 
 You will read a paragraph, extract factual claims, and then use search engine results to fact-check them
-```
+~~~
 PARAGRAPH
 John Smith is married to Lucy Smith. They have five kids, and he works as a software engineer at Microsoft. What search queries should I do to fact-check this?
-```
+~~~
 FACTUAL CLAIMS
 - John Smith is married to Lucy Smith
 - John and Lucy have five kids
 - John works as a software engineer at Microsoft
-```
+~~~
 Here are various search queries issued to research the claims above:
 SEARCH QUERIES
 - John Smith married to Lucy Smith
 - John Smith number of children
 - John Smith software engineer Microsoft
-```
+~~~
 Here are "snippets" of the search results:
 "SNIPPETS":
 [1] John Smith’s wedding was on September 25, 2012
@@ -133,7 +133,7 @@ Here are "snippets" of the search results:
 [3] John was accompanied to the soccer game by his two daughters and three sons
 [4] After spending 10 years at Microsoft, Smith founded his own startup, Tailspin Toys
 [5] John M is the town smith, and he married Fiona. They have a daughter named Lucy
-```
+~~~
 Given the "snippets", fact check each of the factual claims above:
 
 事实检查器，还演示了 chatGPT的两种基本能力，值得再说下：
