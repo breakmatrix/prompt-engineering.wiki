@@ -146,6 +146,7 @@ ChatGPT让这种能力非常好用，普通人也可以用自然语言即聊天�
 
 吴恩达视频有一节专门讲这个，给的例子是传统的情感分析，比如判断电商评论是正面，中性还是负面。
 
+
 ## 最早的设定角色Prompts
 [Awesome ChatGPT Prompts](https://github.com/f/awesome-ChatGPT-prompts)
 
