@@ -127,14 +127,14 @@ SEARCH QUERIES
 - John Smith software engineer Microsoft
 ```
 Here are snippets of the search results:
-SNIPPETS:
+"SNIPPETS":
 [1] John Smith’s wedding was on September 25, 2012
 [2] John Smith was accompanied by his wife Lucy to a party
 [3] John was accompanied to the soccer game by his two daughters and three sons
 [4] After spending 10 years at Microsoft, Smith founded his own startup, Tailspin Toys
 [5] John M is the town smith, and he married Fiona. They have a daughter named Lucy
 ```
-Given the snippets, fact check each of the factual claims above:
+Given the "snippets", fact check each of the factual claims above:
 
 事实检查器，还演示了 chatGPT的两种基本能力，值得再说下：
 
