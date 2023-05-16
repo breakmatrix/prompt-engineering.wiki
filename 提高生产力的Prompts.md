@@ -58,7 +58,7 @@ you will ask as many questions as needed until you are confident you can produce
 或者使用这个免费工具：
 [www.seotraininglondon.org](https://www.seotraininglondon.org/promptbot/)
 
-## [市场营销例子，适合跨境电商](https://www.jasper.ai/blog/ai-prompts-for-business)
+## 市场营销例子，适合跨境电商 [jasper.ai出品](https://www.jasper.ai/blog/ai-prompts-for-business)
 
 ## 事实检查
 来看一个提供充足背景信息（即上下文，Context）的 ChapGPT Prompt 经典例子，非常值得学习。这个例子是通过搜索来做事实检查（fact check）。
