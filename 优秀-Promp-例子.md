@@ -58,7 +58,7 @@ you will ask as many questions as needed until you are confident you can produce
 或者使用这个免费工具：
 [www.seotraininglondon.org](https://www.seotraininglondon.org/promptbot/)
 
-## [市场营销例子](https://www.jasper.ai/blog/ai-prompts-for-business)
+## [市场营销例子，适合跨境电商](https://www.jasper.ai/blog/ai-prompts-for-business)
 
 ## 事实检查
 来看一个提供充足背景信息（即上下文，Context）的 ChapGPT Prompt 经典例子，非常值得学习。这个例子是通过搜索来做事实检查（fact check）。
@@ -111,10 +111,10 @@ Prompt 2:
 英文原文：
 
 You will read a paragraph, extract factual claims, and then use search engine results to fact-check them
----
+```
 PARAGRAPH
 John Smith is married to Lucy Smith. They have five kids, and he works as a software engineer at Microsoft. What search queries should I do to fact-check this?
----
+```
 FACTUAL CLAIMS
 - John Smith is married to Lucy Smith
 - John and Lucy have five kids
@@ -128,10 +128,10 @@ SEARCH QUERIES
 ---
 Here are snippets of the search results:
 SNIPPETS:
-[1] … John Smith’s wedding was on September 25, 2012 …
-[2] … John Smith was accompanied by his wife Lucy to a party
-[3]John was accompanied to the soccer game by his two daughters and three sons
-[4] … After spending 10 years at Microsoft, Smith founded his own startup, Tailspin Toys
+[1] John Smith’s wedding was on September 25, 2012
+[2] John Smith was accompanied by his wife Lucy to a party
+[3] John was accompanied to the soccer game by his two daughters and three sons
+[4] After spending 10 years at Microsoft, Smith founded his own startup, Tailspin Toys
 [5] John M is the town smith, and he married Fiona. They have a daughter named Lucy
 ---
 Given the snippets, fact check each of the factual claims above:
