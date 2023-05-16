@@ -145,3 +145,8 @@ ChatGPT让这种能力非常好用，普通人也可以用自然语言即聊天�
 2. 推理能力，即从给定搜索结果信息中推断是否是事实。这是高级能力，也是判断智能的一个维度。
 
 吴恩达视频有一节专门讲这个，给的例子是传统的情感分析，比如判断电商评论是正面，中性还是负面。
+
+## 最早的设定角色Prompts
+[Awesome ChatGPT Prompts](https://github.com/f/awesome-ChatGPT-prompts)
+
+[ChatGPT 中文调教指南(翻译上面的)](https://github.com/PlexPt/awesome-chatgpt-prompts-zh)
