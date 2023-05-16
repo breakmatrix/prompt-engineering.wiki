@@ -58,7 +58,8 @@ you will ask as many questions as needed until you are confident you can produce
 或者使用这个免费工具：
 [www.seotraininglondon.org](https://www.seotraininglondon.org/promptbot/)
 
-## 市场营销Prompts，适合跨境电商 [jasper.ai出品](https://www.jasper.ai/blog/ai-prompts-for-business)
+## 市场营销Prompts，适合跨境电商 
+[jasper.ai出品](https://www.jasper.ai/blog/ai-prompts-for-business)
 
 ## 事实检查
 来看一个提供充足背景信息（即上下文，Context）的 ChapGPT Prompt 经典例子，非常值得学习。这个例子是通过搜索来做事实检查（fact check）。
@@ -67,10 +68,10 @@ you will ask as many questions as needed until you are confident you can produce
 
 Prompt 1
 您将阅读一段，提取事实声明，然后使用搜索引擎结果对其进行事实核查
-~~~
+***
 段落
 约翰·史密斯与露西·史密斯结婚。他们有五个孩子，他在微软担任软件工程师。我应该执行哪些搜索查询来对此进行事实核查？
-~~~
+***
 
 chatgpt回复：
 
@@ -78,7 +79,7 @@ chatgpt回复：
 - 约翰·史密斯嫁给了露西·史密斯
 - 约翰和露西有五个孩子
 - 约翰在微软担任软件工程师
----
+
 
 Prompt 2:
 
@@ -87,7 +88,7 @@ Prompt 2:
 - 约翰·史密斯嫁给了露西·史密斯
 - 约翰史密斯孩子的数量
 - John Smith 微软软件工程师
-~~~
+***
 以下是搜索结果的片段：
 片段：
 [1] 约翰·史密斯的婚礼于 2012 年 9 月 25 日举行
@@ -95,7 +96,7 @@ Prompt 2:
 [3] 约翰在他的两个女儿和三个儿子的陪同下观看了足球比赛
 [4] 在微软工作 10 年后，史密斯创立了自己的初创公司 Tailspin Toys
 [5] John M 是镇上的铁匠，他娶了 Fiona。他们有一个女儿叫露西
-~~~
+***
 鉴于这些片段，事实检查上面的每个事实声明。
 
 这个例子来自微软提示工程文档： [learn.microsoft.com](https://learn.microsoft.com/en-us/azure/cognitive-services/openai/concepts/advanced-prompt-engineering?pivots=programming-language-chat-completions) 。 也是我三月初开发的原型小工具，微软这个例子的prompt和我写的非常接近。
@@ -111,21 +112,21 @@ Prompt 2:
 英文原文：
 
 You will read a paragraph, extract factual claims, and then use search engine results to fact-check them
-~~~~
+***
 PARAGRAPH
 John Smith is married to Lucy Smith. They have five kids, and he works as a software engineer at Microsoft. What search queries should I do to fact-check this?
-~~~~
+***
 FACTUAL CLAIMS
 - John Smith is married to Lucy Smith
 - John and Lucy have five kids
 - John works as a software engineer at Microsoft
-~~~~
+***
 Here are various search queries issued to research the claims above:
 SEARCH QUERIES
 - John Smith married to Lucy Smith
 - John Smith number of children
 - John Smith software engineer Microsoft
-~~~~
+***
 Here are "snippets" of the search results:
 "snippets":
 [1] John Smith’s wedding was on September 25, 2012
@@ -133,7 +134,7 @@ Here are "snippets" of the search results:
 [3] John was accompanied to the soccer game by his two daughters and three sons
 [4] After spending 10 years at Microsoft, Smith founded his own startup, Tailspin Toys
 [5] John M is the town smith, and he married Fiona. They have a daughter named Lucy
-~~~~
+***
 Given the "snippets", fact check each of the factual claims above:
 
 事实检查器，还演示了 chatGPT的两种基本能力，值得再说下：
@@ -145,7 +146,7 @@ ChatGPT让这种能力非常好用，普通人也可以用自然语言即聊天�
 2. 推理能力，即从给定搜索结果信息中推断是否是事实。这是高级能力，也是判断智能的一个维度。
 
 吴恩达视频有一节专门讲这个，给的例子是传统的情感分析，比如判断电商评论是正面，中性还是负面。
-~~~~
+***
 
 ## 最早的设定角色Prompts
 [Awesome ChatGPT Prompts](https://github.com/f/awesome-ChatGPT-prompts)
