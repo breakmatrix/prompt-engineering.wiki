@@ -126,7 +126,7 @@ SEARCH QUERIES
 - John Smith number of children
 - John Smith software engineer Microsoft
 ```
-Here are snippets of the search results:
+Here are "snippets" of the search results:
 "SNIPPETS":
 [1] John Smith’s wedding was on September 25, 2012
 [2] John Smith was accompanied by his wife Lucy to a party
