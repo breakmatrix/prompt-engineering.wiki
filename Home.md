@@ -1,6 +1,6 @@
 # 中文提示工程资料导航
 
-## [人人都能学的提示工程入门](https://github.com/breakmatrix/prompt-engineering/wiki/%E6%8F%90%E7%A4%BA%E5%B7%A5%E7%A8%8B%E5%85%A5%E9%97%A8)
+## [人人都能学的提示工程入门](https://github.com/breakmatrix/prompt-engineering/wiki/%E4%BA%BA%E4%BA%BA%E9%83%BD%E8%83%BD%E5%AD%A6%E7%9A%84%E6%8F%90%E7%A4%BA%E5%B7%A5%E7%A8%8B%E5%85%A5%E9%97%A8)
 
 
 ## [提示工程进阶](https://github.com/breakmatrix/prompt-engineering/wiki/%E6%8F%90%E7%A4%BA%E5%B7%A5%E7%A8%8B%E8%BF%9B%E9%98%B6)
